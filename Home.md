@@ -1,5 +1,6 @@
-**Latest Version:** [0.19 (Upbeat Giraffe)](https://github.com/wizzomafizzo/starcheat/releases/tag/0.19) [2015-02-05]
-[0.17 (Enraged Koala)](https://github.com/wizzomafizzo/starcheat/releases/tag/0.17) [2014-12-07]
+**Latest Version:** 
+* [0.19 (Upbeat Giraffe)](https://github.com/wizzomafizzo/starcheat/releases/tag/0.19) [2015-02-05]
+* [0.17 (Enraged Koala)](https://github.com/wizzomafizzo/starcheat/releases/tag/0.17) [2014-12-07]
 
 starcheat is a tool for editing [Starbound](http://playstarbound.com/) player save files, plus a set of Python modules for reading and editing Starbound resources like player and asset files. It works on Windows, Linux and Mac.
 
