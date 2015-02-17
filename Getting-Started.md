@@ -2,6 +2,8 @@ New to starcheat or just want to brush up on what it can do? This guide is inten
 
 First and foremost, **don't forget to back up your save files** if you're doing crazy stuff with starcheat. While starcheat does a pretty good job of avoiding save file corruption during normal use, it's primarily targeted at advanced users and makes it very easy to screw things up.
 
+[[_TOC_]]
+
 ## First Startup
 When starcheat first runs it will do some basic first setup and try to detect where Starbound is installed. If everything goes as planned, you should see:
 * A yes/no dialog confirming that the detected Starbound folder is correct.
