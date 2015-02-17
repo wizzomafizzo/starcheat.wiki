@@ -1,4 +1,3 @@
-# Getting Started
 New to starcheat or just want to brush up on what it can do? This guide is intended to be a _thorough_ walkthrough of everything. It will not hold your hand and go through stuff like editing items but will explain what all the buttons and menus do.
 
 First and foremost, **don't forget to back up your save files** if you're doing crazy stuff with starcheat. While starcheat does a pretty good job of avoiding save file corruption during normal use, it's primarily targeted at advanced users and makes it very easy to screw things up.
@@ -33,15 +32,101 @@ This is the meat of starcheat, where you will access everything else.
 
 First we'll run through the menu items at the top:
 * File
-    * **Open**: launches the open player dialog as mentioned in the previous section.
-    * **Reload**: rereads the player file from disk. This is good if you're actively editing and checking a player in Starbound.
-    * **Save**: save all current changes to disk.
-    * **Export...**: exports a copy of the player file to the specified file. Basically makes a copy of the save.
-    * **Export JSON...**: exports a copy of the player file as a JSON text file. This is the same format that Starbound items/mods are in and lets you edit places even starcheat doesn't support.
-    * **Import JSON...**: imports files from the above command. This overwrites keys in the save file, it is possible to make a JSON file that only specifies some keys to overwrite, the rest will be untouched.
-    * **Quit**: quit starcheat, prompts if there are unsaved changes.
+  * **Open**: launches the open player dialog as mentioned in the previous section.
+  * **Reload**: rereads the player file from disk. This is good if you're actively editing and checking a player in Starbound.
+  * **Save**: save all current changes to disk.
+  * **Export...**: exports a copy of the player file to the specified file. Basically makes a copy of the save.
+  * **Export JSON...**: exports a copy of the player file as a JSON text file. This is the same format that Starbound items/mods are in and lets you edit places even starcheat doesn't support.
+  * **Import JSON...**: imports files from the above command. This overwrites keys in the save file, it is possible to make a JSON file that only specifies some keys to overwrite, the rest will be untouched.
+  * **Quit**: quit starcheat, prompts if there are unsaved changes.
 * Tools
-    * Item Browser
-    * Image Browser
-    * Mods
-    * Options
+  * **Item Browser**: opens up a dialog to search and lookup all indexed Starbound items.
+  * **Image Browser**: opens up a dialog to search and view all indexed Starbound images.
+  * **Mods**: displays a list of installed/detected Starbound mods.
+  * **Options**: opens up dialog to change basic starcheat settings.
+* Help
+  * **About**: opens up a dialog with basic version information, site and license links.
+
+And the right side of the window, from top to bottom:
+* UUID
+  * The first part is the header of the save file. It will generally always be "SBVJ01". This is not used anywhere outside Starbound's own internals.
+  * The second part is your player's UUID itself. This gives your player a unique identity that won't clash with any other save files in the world (in theory!). This is also the filename of the save file, it must always match.
+  * The button on the right simply copies the UUID to the clipboard for convenience.
+* Name
+  * This is your player's name in-game. Set it to any text you like.
+  * The button on the right will generate a random name for your player. This uses the same mechanism as the random name button in Starbound.
+* Description
+  * Not used much in-game, you'll occasionally see it above your player. Set it to any text you like.
+* Game Mode
+  * Change your player's current difficulty level.
+* Pixels
+  * Change your player's current number of pixels.
+* Species
+  * Change you player's current species setting.
+  * Be warned, switching is not perfect and can end up with funky colours or facial images if you don't manually update things in the appearance dialog.
+  * This will list all possible species in the game including those hidden in vanilla and modded species.
+* Gender
+  * Change whether your player is male or female.
+* Health
+  * Change your player's current health percentage.
+  * This is not very interesting since the Upbeat Giraffe update. This value represents a percentage of your total health, not the exact number. If you want to change your max health you need to do it with an item.
+  * The button on the right simply fills the health bar to full.
+* Energy
+  * Change your player's current energy percentage. Works just like health.
+* Buttons, from left to right
+  * Open the manage appearance dialog.
+  * Open the manage blueprints/recipes dialog.
+  * Open the manage techs dialog.
+
+And finally the left side. These are all inventory slots where you can store items. Double click a slot to open the item edit dialog for it, right click to see a context menu with more options.
+
+Right click menu
+* Edit...: open the item edit dialog for this slot. Identical to double clicking a slot.
+* Import...: open the import item dialog. Explained further in the item edit dialog section, this is just a way to import items onto empty slots.
+* Trash: delete the item. It will prompt you to confirm before it does it.
+* Sort By...: only shows in the main and tile bag. Lets you sort your items by name, asset category and item count.
+* Clear Held Items: only shows on essentials bar, wielded and action bar. This refers to your active held item and the one it swap to when you hit "x" in game. Can be useful when developing mods.
+
+Bags/slots, full slots will show the items basic inventory icon and has a tooltip displaying the item's name and current amount.
+* Back, Head, Chest, Legs: these all function the same. The slot on the left is your vanity item, the slot on the right is your main. Be careful putting items here that aren't meant to be equipped.
+* Wielded: currently wielded weapons. Corresponds to the left and right hand same as in game.
+* Essentials: the set of three slots you see at the top of the screen in Starbound. Normally these are locked down, but you can put whatever you want there from starcheat.
+* Mouse: this is a special slot which says what item is currently attached to the mouse, this is updated when you're moving items around in game. Can be useful for removing mod items that crash the game.
+* Action Bar: the set of 10 slots at the top of the screen in game.
+* Main Bag/Tile Bag: your main inventory bags, they function identically.
+
+## Edit Item Dialog
+If you get serious with starcheat, this is generally where you'll spend most of your time. It is accessed by double clicking an inventory slot from the main window. This dialog will let you change any options/parameters set on an item and search for new items to set. If you try edit an empty slot, starcheat will prompt you to pick a new item to generate first.
+
+First, the left side of the dialog:
+* Icon: currently this displays whatever item image starcheat can find first, this can either be the inventory icon or the item's normal sprite when held or placed somewhere. It does not currently show modified colours.
+* Item Info: this displays a basic overview of an item's properties. Currently it doesn't cover too many properties and only those actively set on the item (no lookups from the assets), this will change in the future.
+* Trash Item: will display a dialog confirming whether you want to delete the item or not. If so, the inventory slot will be immediately cleared and the dialog will be closed.
+* Export Item: allows you to export a copy of the item as a JSON file, prompting you for a filename. This is the same format Starbound uses for mods, this lets you edit your item in a text editor or share it with people.
+* Import Item: imports an exported JSON item file, prompts for location.
+
+And the right:
+* Item ID: this is the unique item key that refers to the type of item this is in the Starbound assets. You can set it to what you like but be warned, if it doesn't match back to an existing asset or if the parameters aren't right, Starbound will destroy the item and convert it to a Perfectly Generic Item. Generally you won't touch it.
+* Find An Item: this button will launch the Item Browser dialog and allow you to search for and choose a new item type for the slot. If you do pick an item, it will completely replace the old item.
+* Count: set the current amount of the item on the slot. Goes up to 1000 by default.
+* Max Count: this button will simply set the current count to the max possible value. If the item has a key called maxStack, it will prefer this value (items like armour and weapons that shouldn't be stacked use this), but it can still be manually set up to 1000.
+
+Item Parameters: this is where the magic happens for making custom items. Each entry in the list is a separate parameter you can edit, what each one does depends entirely on the type of item and won't be explained in this guide. Check the guides section on the wiki for some information or find some modding guides on the Starbound website.
+* Buttons
+  * Edit Option: will open up a dialog to edit the selected item parameter. Double clicking a parameter will open the same dialog.
+  * Add Option: opens a dialog that lets you create a brand new item parameter, this dialog is explained in the next section.
+  * Remove Option: deletes the selected item parameter. Note, if there are multiple parameters with the same key name, this button will delete all of them!
+* Parameter Editing Dialogs: when you edit a parameter, starcheat has some special dialogues to edit certain types of parameters for convenience. The different types are:
+  * Boolean: this will immediately toggle the value to True or False.
+  * Integer: will display a spinbox letting you pick a positive or negative whole number.
+  * Float: will display a spinbox similar to above, but with decimals as well.
+  * String: displays a textbox to edit a single line of text.
+  * Image: some keys will display the image browser dialog which will let you search for images to fill it.
+  * JSON: this is the default dialog for all parameters not matching above types, this dialog lets you edit the parameter as raw JSON and update the parameters name key. It will also let you change the overall type of a parameter.
+* Right click menu
+  * Edit...: identical to clicking the edit button.
+  * Edit Raw JSON...: let's you skip straight to the JSON edit dialog, ignoring any of the helper dialogs mentioned above.
+  * Remove: identical to clicking the remove button.
+  * Remove All: clears out every single parameter currently set on the item.
+
+Click OK to save your changes, Cancel to discard them. All saved changes will be reflected in the slot you were editing.
