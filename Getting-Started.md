@@ -2,21 +2,42 @@ New to starcheat or just want to brush up on what it can do? This guide is inten
 
 First and foremost, **don't forget to back up your save files** if you're doing crazy stuff with starcheat. While starcheat does a pretty good job of avoiding save file corruption during normal use, it's primarily targeted at advanced users and makes it very easy to screw things up.
 
-[[_TOC_]]
+* First Startup
+* Open Player
+* Main Window
+* Edit Item
+* Item Browser
+* Manage Appearance
+* Manage Blueprints
+* Manage Techs
+* Image Browser
+* Mods
+* Options
 
-## First Startup
-When starcheat first runs it will do some basic first setup and try to detect where Starbound is installed. If everything goes as planned, you should see:
-* A yes/no dialog confirming that the detected Starbound folder is correct.
-    * If you don't think it is, clicking no will open up a dialog to pick the folder manually.
+# First Startup
+When starcheat first runs, it will try to detect where Starbound is installed and set things up for itself.
+
+If everything goes as planned, you should see these things:
+
+![Found Starbound Folder](http://i.imgur.com/5nfOufM.png)
+* A yes/no dialog confirming that the detected Starbound folder is correct. If you don't think it is, clicking no will open up a dialog to pick the folder manually.
+
+![Indexing...](http://i.imgur.com/MZAQ0HU.png)
 * A progress bar showing the current status of Starbound assets being indexed.
-    * Why does starcheat need to do this? Starbound has 10s of thousands of assets now which takes forever to search through. This process flicks through every assets, picks out the most common information and stores it in an internal database. This means that viewing and searching Starbound assets is _much faster_. The index needs to be updated periodically to match up with Starbound and mods, but starcheat should do a pretty good job of detecting when this is required.
+
+Why does starcheat need to do this? Starbound has 10s of thousands of assets now which takes forever to search through. This process flicks through every assets, picks out the most common information and stores it in an internal database. This means that viewing and searching Starbound assets is _much faster_. The index needs to be updated periodically to match up with Starbound and installed mods, but starcheat should do a pretty good job of detecting when this is required.
+
+![Finished Indexing](http://i.imgur.com/3wgpQoA.png)
 * A dialog confirming how many assets were indexed.
-* A dialog listing all players available to edit.
 
-This step is relatively complicated and one of the parts of starcheat most prone to error. If you get any crashes or error dialogs but you're certain everything is correct, please post a new bug report to the [issues](https://github.com/wizzomafizzo/starcheat/issues) section.
+This setup is relatively complicated and one of the parts of starcheat most prone to error. If you get any crashes or error dialogs but you're certain everything is correct, please post a new bug report to the [issues](https://github.com/wizzomafizzo/starcheat/issues) section.
 
-## Open Players
-This dialog displays every time starcheat starts up or if you want to switch to a different player. It is pretty basic and just consists of:
+# Open Players
+This dialog displays every time starcheat starts up or if you want to switch to a different player.
+
+![Open Player](http://i.imgur.com/bXsMfuZ.png)
+
+It is pretty basic and just consists of:
 * Listing of all editable players.
     * Icons on the left of each entry is a live preview of your characters.
     * The center text is your player's name.
@@ -31,6 +52,8 @@ Click the Open button to open the player (duh) and the cancel button to close th
 
 ## Main Window
 This is the meat of starcheat, where you will access everything else.
+
+![Main Window](http://i.imgur.com/oHOwPlh.png)
 
 First we'll run through the menu items at the top:
 * File
