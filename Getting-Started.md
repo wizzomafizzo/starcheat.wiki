@@ -23,7 +23,7 @@ This dialog displays every time starcheat starts up or if you want to switch to 
     * Invalid players will be silently skipped.
 * Trash player button.
     * This will not delete your player, it will move all relevant files from the Starbound folder to starcheat's own config folder. It will display a dialog to confirm you actually want to trash the player, this dialog will say exactly where it will get moved to.
-* Rescan players button.
+* Refresh players button.
     * This will recheck the player folder and update the editable player list. This button exists because starcheat keeps a copy of all players in memory each time it starts up, which may not reflect what is currently on disk. It does this because players can take a long time to load up initially when you have a lot, this feature improves the speed of switching open players significantly.
 
 Click the Open button to open the player (duh) and the cancel button to close the dialog. Cancelling the dialog on first load will close starcheat completely. Cancelling while in starcheat will not do anything else.
@@ -33,10 +33,15 @@ This is the meat of starcheat, where you will access everything else.
 
 First we'll run through the menu items at the top:
 * File
-    * Open: launches the open player dialog as mentioned in the previous section.
-    * Reload: rereads the player file from disk. This is good if you're actively editing and checking a player in Starbound.
-    * Save: save all current changes to disk.
-    * Export...: exports a copy of the player file to the specified file. Basically makes a copy of the save.
-    * Export JSON...: exports a copy of the player file as a JSON text file. This is the same format that Starbound items/mods are in and lets you edit places even starcheat doesn't support.
-    * Import JSON...: imports files from the above command. This overwrites keys in the save file, it is possible to make a JSON file that only specifies some keys to overwrite, the rest will be untouched.
-    * Quit: quit starcheat, prompts if there are unsaved changes.
+    * **Open**: launches the open player dialog as mentioned in the previous section.
+    * **Reload**: rereads the player file from disk. This is good if you're actively editing and checking a player in Starbound.
+    * **Save**: save all current changes to disk.
+    * **Export...**: exports a copy of the player file to the specified file. Basically makes a copy of the save.
+    * **Export JSON...**: exports a copy of the player file as a JSON text file. This is the same format that Starbound items/mods are in and lets you edit places even starcheat doesn't support.
+    * **Import JSON...**: imports files from the above command. This overwrites keys in the save file, it is possible to make a JSON file that only specifies some keys to overwrite, the rest will be untouched.
+    * **Quit**: quit starcheat, prompts if there are unsaved changes.
+* Tools
+    * Item Browser
+    * Image Browser
+    * Mods
+    * Options
