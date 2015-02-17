@@ -1,5 +1,5 @@
 **Latest version:** 
-* [0.19](https://github.com/wizzomafizzo/starcheat/releases/tag/0.19) (Upbeat Giraffe) [2015-02-05]
+* [0.20](https://github.com/wizzomafizzo/starcheat/releases/tag/0.20) (Upbeat Giraffe) [2015-02-17]
 * [0.17](https://github.com/wizzomafizzo/starcheat/releases/tag/0.17) (Enraged Koala) [2014-12-07]
 
 These are builds of the latest development version. They should work fine, but may be unstable. **Don't forget to back up your save files before using them.**
