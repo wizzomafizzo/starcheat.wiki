@@ -7,5 +7,4 @@
 ----
 
 * [[Guides]]
-* [[Custom Items|Items]]
-* [[Custom Players/Saves|Players]]
+* [[Custom Item Examples|Items]]
