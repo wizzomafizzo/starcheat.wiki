@@ -130,3 +130,61 @@ Item Parameters: this is where the magic happens for making custom items. Each e
   * Remove All: clears out every single parameter currently set on the item.
 
 Click OK to save your changes, Cancel to discard them. All saved changes will be reflected in the slot you were editing.
+
+## Item Browser
+This dialog allows you to view and search through all indexed Starbound item assets. It can be launched from the Tools menu in the starcheat main window, or using the search items button in the item edit dialog.
+
+On the left, how you search for item assets:
+* Category: use this to filter down searches to certain categories. Categories are determined simply by the assets file extension at index.
+* Filter: use this to search for assets by name. Matches to both the asset id/itemName and shortDescription keys.
+* Results list: where the search results will show. starcheat will prefer to show the shortDescription and fallback on the asset id. Results are live updated as you change the filter/category.
+
+On the right:
+* Item Info/Icon: this is identical to the item info in the item edit dialog.
+* Default parameters list: this is a list of every top level JSON item in the read asset. These are the default values written when a new item is generated, Starbound doesn't need all of them to work (it will lookup default values for missing keys) but this method works fine.
+
+When the item browser is launched from the main window, it will only have a close button. From the item edit dialog, it will be OK and Cancel, OK will completely overwrite the current item in the item edit dialog.
+
+## Appearance
+This is where you can change all the appearance values in a save file. Each set of combo boxes maps directly to the folder of assets that matches up to this species and gender. If a combo box is disabled, there are no files to set for that species.
+
+* Player preview: this is a preview of your character with all current changes applied, it is updated live.
+* Hair: sets the hair image to use.
+* Face: sets the face image to use. This is used for different things on different species, often may not be used at all.
+* Mask: sets the "facial mask" image to use. Same deal as face, not used often.
+* Personality: this picks the stance the player defaults to. It corresponds to a certain offset of the species' body sprite sheet (the idle ones).
+
+Each eye dropper button will open up a dialog to pick replacement colours for each relevant image that makes up the body. The "Favorite" colour is an exception, it only allows you to set a single colour, which will open a standard color picker dialog.
+
+Colour picker dialog
+This can be confusing at first, but it should make sense once you understand how it works.
+
+This dialog shows the same method Starbound uses internally to replace colours on images:
+* Load up the original image
+* Starting from the top of the list of colours, replace the colour in the left column with the column on the right
+* Repeat from each remaining row in sequence
+
+Replacements further down the list can override the ones before it. For example, if the first row replaced red with blue, and the second row replaced blue with green, all colours replaced in the first step will be included in the second replacement.
+
+* Colour table: double click a cell in the table to open a standard colour picker dialog to replace what was in it.
+* Add button: add a new blank replacement row.
+* Remove button: remove the currently selected row. Note, if there are multiple identical rows (same colours on both sides) they will all be removed.
+
+Updated colour replacements should show live in the appearance dialog under it.
+
+## Manage Blueprints
+This dialog let's you manage your player's know recipes/blueprints and search through all indexed ones.
+
+* Known blueprints list: this is a straight list of all known blueprint ids. Multiple can be selected at once.
+* Learn Blueprint <-: copy the selected blueprints on the right to your to known list.
+* Unlearn blueprint ->: remove all selected blueprints in the known list.
+* Category: filter all blueprints by category. This is taken from a key in the blueprint assets.
+* Filter: filter further by the blueprint's name/id.
+* Results list: all results based on the above filters. Live updates.
+* Blueprint info: basic info about the first selected blueprint in the results list.
+  * Craftable in: list of crafting stations it can be made in.
+  * In: item ids that go in to craft the items and the amount.
+  * Out: item id that comes out of the crafting and the amount.
+* Clear new blueprints: Starbound maintains a list of "new" learned blueprints to show the new badge in game. This button just clears out that list.
+
+Changes to blueprints will save as soon as you click Close.
