@@ -188,3 +188,43 @@ This dialog let's you manage your player's know recipes/blueprints and search th
 * Clear new blueprints: Starbound maintains a list of "new" learned blueprints to show the new badge in game. This button just clears out that list.
 
 Changes to blueprints will save as soon as you click Close.
+
+## Manage Techs
+This dialog lets you manage your player's known, enabled and equipped techs.
+
+* Available techs list: this is a list of all indexed Starbound techs that are not already known to the player.
+* Unlearn tech: delete the selected tech entirely from the known list.
+* Learn tech: add the selected tech in the available list to the known list. The tech will be disabled by default.
+* Enable/disable tech: toggle the enabled state of the selected tech in the known list. This will mark whether or not the tech is locked out in the tech GUI in game.
+* Learn All Techs: add every available tech to your player and enable them.
+* Tech info: shows some basic info about the selected tech
+* Equip head, body, legs, suit: the button at the top will equip the selected tech in the slot, the button below will empty the slot out. These buttons will enable/disable depending if the tech is the right type for that slot.
+* Edit default movement: this button will open up a JSON editor to update the "movementController" key on the player. This is a set of temporary values saying how your player moves by default. Often these values are overridden by items and techs, but some can last for ages.
+
+Changes to techs will save as soon as you click Close.
+
+## Image Browser
+This dialog lets you search and view all indexed Starbound images.
+
+* Search: your search query, this matches the filename and folder of the asset.
+* Search button: runs the search, this can have a lot of results.
+* Results list: results of your search, shown as full paths to the asset
+* Preview: a view of the selected image in the result list.
+* Image path: this textbox will be filled with the full path to the image assets. This can be copied directly to an item.
+
+When launched from the Tools menu, there will only be a Close button which saves nothing. From the item edit dialog, it will set the selected parameter to the full image asset path.
+
+## Mods
+This dialog displays a list of Starbound mods detected and indexed by starcheat.
+
+* Mod list: list of all top level mod files/folders indexed, relative to the root Starbound folder.
+* Export button: this lets you export a plaintext list of mods installed. It will pop up a dialog to specify the export filename.
+
+## Options
+Lets you set some options in starcheat itself.
+
+* Starbound folder: sets the configured Starbound folder that starcheat reads from. If you change this, starcheat will force a reindex.
+* Starbound Assets: total number of indexed assets. The rebuild button lets you force a reindex if starcheat didn't detect changes correctly.
+* Check for updates: set whether or not starcheat checks for new versions on startup.
+
+When you click Close, starcheat will do a refresh of the currently open player.
