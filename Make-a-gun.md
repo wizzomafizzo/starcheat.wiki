@@ -11,7 +11,7 @@ A lot of modding for guns is simply changing numbers. You can see them when you 
 
 *  **firePosition**: Where your gun spawns its muzzle flash and projectiles
 
-*  **drawables**: How your gun looks. You can use any image file in the game! The position of the image is determined by x and y coordinates. You can also change the color of the images but I never bothered to figure that out. Feel free to open up other guns and see how they're drawn. (Note: It is possible to modify certain colors of the sprites by adding ?replace;______=______; after the .png file. Use http://html-color-codes.info/colors-from-image/ to get the hex code for certain colors to replace, and then use http://www.colorpicker.com/ to choose and find the hex code of colors you want. An Example would be like this:/items/guns/randomgenerated/standard/rocketlauncher/butt/14.png?replace;E35F5D=AEA7FF;B22042=5144E2;871132=1306A4",
+*  **drawables**: How your gun looks. You can use any image file in the game! The position of the image is determined by x and y coordinates. Feel free to open up other guns and see how they're drawn. (Note: It is possible to modify certain colors of the sprites by adding ?replace;______=______; after the .png file. Use http://html-color-codes.info/colors-from-image/ to get the hex code for certain colors to replace, and then use http://www.colorpicker.com/ to choose and find the hex code of colors you want. An Example would be like this:/items/guns/randomgenerated/standard/rocketlauncher/butt/14.png?replace;E35F5D=AEA7FF;B22042=5144E2;871132=1306A4",
 The first hex color code is the original color of the sprite that you want to replace, and the second is the color you actually do want.
 
 * **fireSound**: Self-explanatory (If ya still don't get it, it's the sound ya gun makes when you shoot)
@@ -63,7 +63,7 @@ Here are values you need to add:
 * **level1ChargeTime**: indicates the first portion of the charge
 * **level2ChargeTime**: Includes the first charge time. This is basically the FULL charge time required and is generally double level 1's time as **level1ChargeTime** would be used signify the halfway mark.
 
-Example gun which uses most of the added content: [[Thor]]
+Example gun which uses most of the added content: [[Thor]], [[HGB]]
 
 Now if you create errors by using incorrect formatting or spelling file names wrong you will either crash the game or cause your item to turn into a useless "Perfectly Generic Item" so make sure you spell things right and look at other guns to see how their formatting works.
 
