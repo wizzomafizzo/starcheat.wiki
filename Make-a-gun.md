@@ -63,6 +63,7 @@ Here are values you need to add:
 * **level1ChargeTime**: indicates the first portion of the charge
 * **level2ChargeTime**: Includes the first charge time. This is basically the FULL charge time required and is generally double level 1's time as **level1ChargeTime** would be used signify the halfway mark.
 
+Example gun which uses most of the added content: [[Thor]]
 
 Now if you create errors by using incorrect formatting or spelling file names wrong you will either crash the game or cause your item to turn into a useless "Perfectly Generic Item" so make sure you spell things right and look at other guns to see how their formatting works.
 
