@@ -40,7 +40,7 @@ In Finder:
 
 ## How to get logs
 
-This will point you to where the starcheat logs are stored. If you're trying to report an error, you only need to upload the **`starcheat.log`** file. If you need a place to upload it, use a pastebin site like [dpaste](http://dpaste.com/).
+This will point you to where the starcheat logs are stored. If you're trying to report an error, you only need to upload the **`starcheat.log`** file. If you need a place to upload it, use a pastebin site like [gist](https://gist.github.com/).
 
 ### Windows
 
